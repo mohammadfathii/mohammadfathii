@@ -20,6 +20,8 @@ I'm a developer focused on the .NET ecosystem, backend development, and software
 - **Focus:** Backend development and software design
 - **Ecosystem:** C# and .NET
 - **Interests:** Modularity, separation of concerns, and architectural trade-offs
+- **Backend skills:** API development, structured logging, and RabbitMQ messaging
+- **Familiar with:** Redis, OAuth 2.0, and Keycloak
 
 ## 02 / Engineering Stack
 
@@ -65,7 +67,40 @@ I'm a developer focused on the .NET ecosystem, backend development, and software
 | **Microservices** | Independently deployable services organized around business capabilities |
 | **Event-Driven Architecture (EDA)** | Loosely coupled components communicating through events, often asynchronously |
 
-## 04 / GitHub Activity
+## 04 / Backend Engineering
+
+### API Development
+
+![API Development](https://img.shields.io/badge/API_Development-16324F?style=for-the-badge)
+
+Designing and developing backend APIs in the .NET ecosystem.
+
+### Messaging & Event-Driven Systems
+
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+Using RabbitMQ as a message broker for asynchronous communication between application components and services.
+
+### Caching & In-Memory Data Stores
+
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+Familiar with Redis and its role in caching, fast data access, and distributed applications.
+
+### Identity & Access Management (IAM)
+
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-16324F?style=for-the-badge)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
+
+Familiar with OAuth 2.0 authorization concepts and Keycloak as an identity and access management provider.
+
+### Logging & Observability
+
+![Structured Logging](https://img.shields.io/badge/Structured_Logging-16324F?style=for-the-badge)
+
+Using structured, contextual logs to make application behavior easier to query, troubleshoot, and monitor.
+
+## 05 / GitHub Activity
 
 <div align="center">
 
